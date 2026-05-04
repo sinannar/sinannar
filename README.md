@@ -3,9 +3,7 @@
 ### Hello 🌍
 <p> 
  Hi there👋 <br>
- I am Sinan Nar. I born and grow up in Turkiye🇹🇷 then migrated to New Zealand🇳🇿 <br>
- You can find some cool informationℹ️ about me below, I tried to make it look nice🕶️ <br>
- If you need to reach me☎️, think twice2️⃣, and if you are still keen, use <em>Links & Contacts</em> below<br>
+ I am Sinan Nar. I am a Consultant who focuses on an Apps and AI. I am working at ARINCO which is Microsoft and GitHub partner consultancy. I co-organise the Aotearoa Azure User Group and the Auckland .NET User Group. I am an experienced and certified software engineer, specialise in the Microsoft ecosystem, with a focus on Azure and GitHub.
  
 </p>
 
