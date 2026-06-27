@@ -79,14 +79,4 @@ Experienced, certified software engineer in the Microsoft ecosystem with a focus
 | Junior Software Engineer | Private Flight Global | Feb 2017 — Feb 2018 |
 | Software Engineer Intern | Private Flight Global | Dec 2016 — Feb 2017 |
 
----
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sinannar&show_icons=true&locale=en&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sinannar&theme=github-dark&hide_border=true)
-
-</div>
