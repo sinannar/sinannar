@@ -81,15 +81,6 @@ Experienced, certified software engineer in the Microsoft ecosystem with a focus
 
 ---
 
-## 📝 Recent Blog Posts
-
-- [Aspire with AI (MCP)](https://sinannar.github.io/blog/007-globalazure2026/) — Apr 2026
-- [Hands-On with Aspire](https://sinannar.github.io/blog/006-dotnetmeetup-february2026/) — Apr 2026
-- [.NET Aspire @ Junior Dev UG](https://sinannar.github.io/blog/005-juniordev-meetup/) — Aug 2025
-- [Intro to .NET Aspire](https://sinannar.github.io/blog/004-dotnet-aspire/) — Jul 2025
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
